@@ -30,7 +30,7 @@
     "react-oidc-context": "^3.3.0",
     "sonner": "^2.0.7",
     "spacetimedb": "^2.0.2",
-    "zeptomail": "^7.0.2"
+    "zeptomail": "^8.0.0"
   },
   "devDependencies": {
     "@types/node": "^25.3.5",
